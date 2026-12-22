@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Clockmaker's Study — an escape room game</title>
+<style>
+  body { margin: 0; background: #2b2012; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 100vh; font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif; }
+  canvas { max-width: 98vw; max-height: 92vh; border-radius: 12px; box-shadow: 0 12px 48px rgba(0,0,0,0.55); cursor: pointer; }
+  p { color: #f9dc9a; margin: 10px 0 0; font-size: 14px; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720" aria-label="The Clockmaker's Study: an escape room game. Search one bright room, solve three locks, escape in ten minutes."></canvas>
+<p>Click objects to search · select an item, then click where to use it · HINT costs 30s · M mute · R restart</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
